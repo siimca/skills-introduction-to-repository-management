@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @siimca
+/src/backend/database.py      @siimca
+/src/backend/routers/auth.py  @siimca
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @siimca
